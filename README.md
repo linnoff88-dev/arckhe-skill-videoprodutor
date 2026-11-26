@@ -1,34 +1,34 @@
-﻿# skill-videoprodutor â€” o Produtor
+ï»¿# skill-videoprodutor ê¢â¬â o Produtor
 
-> **Norte:** entro com **um link / fonte de dados** â†’ sai o **plano + a execuÃ§Ã£o** de um **vÃ­deo profissional** (propaganda ou explicativo). Uma coisa sÃ³, ponta a ponta.
+> **Norte:** entro com **um link / fonte de dados** ê¢â â sai o **plano + a execuêÂ§êÂ£o** de um **vêÂ­deo profissional** (propaganda ou explicativo). Uma coisa sêÂ³, ponta a ponta.
 
-**videoprodutor** ("o Produtor") Ã© o **orquestrador** do ecossistema de vÃ­deo do usuÃ¡rio, empacotado como skill
-instalÃ¡vel. Ele nÃ£o reinventa render nem geraÃ§Ã£o â€” **coordena as peÃ§as que jÃ¡ existem** (planejamento, direÃ§Ã£o,
-prompt, imagem, voz, render) numa linha de montagem Ãºnica. SaÃ­da em **16:9 e 9:16**, dark premium INEMA.CLUB,
-**tudo local** (sem chave de API). Imagem (flux2-klein) Ã© o padrÃ£o; **SVG Ã© fallback automÃ¡tico** quando nÃ£o hÃ¡
+**videoprodutor** ("o Produtor") êÂ© o **orquestrador** do ecossistema de vêÂ­deo do usuêÂ¡rio, empacotado como skill
+instalêÂ¡vel. Ele nêÂ£o reinventa render nem geraêÂ§êÂ£o ê¢â¬â **coordena as peêÂ§as que jêÂ¡ existem** (planejamento, direêÂ§êÂ£o,
+prompt, imagem, voz, render) numa linha de montagem êÂºnica. SaêÂ­da em **16:9 e 9:16**, dark premium INEMA.CLUB,
+**tudo local** (sem chave de API). Imagem (flux2-klein) êÂ© o padrêÂ£o; **SVG êÂ© fallback automêÂ¡tico** quando nêÂ£o hêÂ¡
 servidor de imagem.
 
-**VersÃ£o da Skill:** `v0.2.0` Â· esquema `vX.yy.xxx` (yy = recurso, xxx = bug) Â· histÃ³rico em [`skill/videoprodutor/CHANGELOG.md`](skill/videoprodutor/CHANGELOG.md).
+**VersêÂ£o da Skill:** `v0.2.0` êÂ· esquema `vX.yy.xxx` (yy = recurso, xxx = bug) êÂ· histêÂ³rico em [`skill/videoprodutor/CHANGELOG.md`](skill/videoprodutor/CHANGELOG.md).
 
 ## Por que existe
 
-O usuÃ¡rio jÃ¡ tem ~11 skills e 6 motores de vÃ­deo espalhados. **~70% da fÃ¡brica jÃ¡ existe**, mas falta a peÃ§a que
-**conecta o link Ã  execuÃ§Ã£o automÃ¡tica**. Esta skill Ã© essa peÃ§a.
+O usuêÂ¡rio jêÂ¡ tem ~11 skills e 6 motores de vêÂ­deo espalhados. **~70% da fêÂ¡brica jêÂ¡ existe**, mas falta a peêÂ§a que
+**conecta o link êÂ  execuêÂ§êÂ£o automêÂ¡tica**. Esta skill êÂ© essa peêÂ§a.
 
-DecisÃ£o estratÃ©gica: **nÃ£o refazer do zero, nÃ£o manter silos** â€” montar a fÃ¡brica reusando o que jÃ¡ funciona,
+DecisêÂ£o estratêÂ©gica: **nêÂ£o refazer do zero, nêÂ£o manter silos** ê¢â¬â montar a fêÂ¡brica reusando o que jêÂ¡ funciona,
 com Remotion como motor de render unificado (camada cinema do pixflow + componentes do remotion-templates para
-texto cinÃ©tico e ilustraÃ§Ã£o de tÃ³pico).
+texto cinêÂ©tico e ilustraêÂ§êÂ£o de têÂ³pico).
 
 ## A linha de montagem
 
 ```
 LINK / FONTE
-  â†’ entender (tema, dados, Ã¢ngulo)
-  â†’ PLANO        (video-plan-editor â†’ plano-edicao.json: roteiro, beats, tÃ³picos, CTA)
-  â†’ DIREÃ‡ÃƒO+IMG  (mdd/promptprof brief fiel â†’ flux2-klein imagem  OU  SVG auto)
-  â†’ VOZ+TIMING   (inemavox/Kokoro narraÃ§Ã£o + duraÃ§Ãµes + timestamps)
-  â†’ RENDER       (3 camadas: parallax/cinema + texto cinÃ©tico + ilustraÃ§Ã£o de tÃ³pico)
-  â†’ VÃDEO PROFISSIONAL  (preset: propaganda | explicativo Â· 16:9 + 9:16)
+  ê¢â â entender (tema, dados, êÂ¢ngulo)
+  ê¢â â PLANO        (video-plan-editor ê¢â â plano-edicao.json: roteiro, beats, têÂ³picos, CTA)
+  ê¢â â DIREêâ¡êÆO+IMG  (mdd/promptprof brief fiel ê¢â â flux2-klein imagem  OU  SVG auto)
+  ê¢â â VOZ+TIMING   (inemavox/Kokoro narraêÂ§êÂ£o + duraêÂ§êÂµes + timestamps)
+  ê¢â â RENDER       (3 camadas: parallax/cinema + texto cinêÂ©tico + ilustraêÂ§êÂ£o de têÂ³pico)
+  ê¢â â VêÂDEO PROFISSIONAL  (preset: propaganda | explicativo êÂ· 16:9 + 9:16)
 ```
 
 ## Instalar
@@ -41,50 +41,50 @@ Ou manualmente: copie/symlink `skill/videoprodutor` para `~/.claude/skills/video
 
 ## O que ela faz
 
-As **3 camadas** que tornam um vÃ­deo "profissional" (nÃ£o slideshow):
+As **3 camadas** que tornam um vêÂ­deo "profissional" (nêÂ£o slideshow):
 
-1. **Cinema** â€” fundo com profundidade (imagem + vÃ©u + parallax/ken-burns).
-2. **Texto cinÃ©tico** â€” nÃºmero/tÃ­tulo/Ãªnfase animados (GSAP).
-3. **IlustraÃ§Ã£o do tÃ³pico** â€” Ã­cone/diagrama/contador que mostra o que se narra (SVG animado no fallback).
+1. **Cinema** ê¢â¬â fundo com profundidade (imagem + vêÂ©u + parallax/ken-burns).
+2. **Texto cinêÂ©tico** ê¢â¬â nêÂºmero/têÂ­tulo/êÂªnfase animados (GSAP).
+3. **IlustraêÂ§êÂ£o do têÂ³pico** ê¢â¬â êÂ­cone/diagrama/contador que mostra o que se narra (SVG animado no fallback).
 
-Linha de montagem: `link â†’ plano (vpe) â†’ roteiro â†’ voz (Kokoro) â†’ arte (flux2-klein OU SVG auto) â†’ compor (3 camadas) â†’ validar â†’ render 16:9 + 9:16`.
+Linha de montagem: `link ê¢â â plano (vpe) ê¢â â roteiro ê¢â â voz (Kokoro) ê¢â â arte (flux2-klein OU SVG auto) ê¢â â compor (3 camadas) ê¢â â validar ê¢â â render 16:9 + 9:16`.
 
-## IntegraÃ§Ã£o: `remotion-templates` (peÃ§a oficial das camadas 2 e 3)
+## IntegraêÂ§êÂ£o: `remotion-templates` (peêÂ§a oficial das camadas 2 e 3)
 
-Os [**remotion-templates**](https://github.com/inematds/remotion-templates) â€” 81 componentes Remotion (React, sÃ³ hooks do Remotion, sem CSS keyframes nem libs externas) â€” sÃ£o a biblioteca que o Produtor usa para **texto cinÃ©tico** e **ilustraÃ§Ã£o de tÃ³pico**. O mapa Ã© quase 1:1 com as 3 camadas:
+Os [**remotion-templates**](https://github.com/inematds/remotion-templates) ê¢â¬â 81 componentes Remotion (React, sêÂ³ hooks do Remotion, sem CSS keyframes nem libs externas) ê¢â¬â sêÂ£o a biblioteca que o Produtor usa para **texto cinêÂ©tico** e **ilustraêÂ§êÂ£o de têÂ³pico**. O mapa êÂ© quase 1:1 com as 3 camadas:
 
 | Camada | Categorias do remotion-templates |
 |---|---|
-| **1 Â· Cinema** | Cinematic (ken-burns, parallax-pan, vignette, film-burn) Â· Background Â· Transition |
-| **2 Â· Texto cinÃ©tico** | Text (animated-text, typewriter, glitch, slide, pulsing) Â· Intro/Outro (chapter-title, lower-third, end-card) |
-| **3 Â· IlustraÃ§Ã£o do tÃ³pico** | Charts & Data (stat-counter, progress, comparison, donut) Â· Content Animation (animated-list, progress-steps, countdown) |
+| **1 êÂ· Cinema** | Cinematic (ken-burns, parallax-pan, vignette, film-burn) êÂ· Background êÂ· Transition |
+| **2 êÂ· Texto cinêÂ©tico** | Text (animated-text, typewriter, glitch, slide, pulsing) êÂ· Intro/Outro (chapter-title, lower-third, end-card) |
+| **3 êÂ· IlustraêÂ§êÂ£o do têÂ³pico** | Charts & Data (stat-counter, progress, comparison, donut) êÂ· Content Animation (animated-list, progress-steps, countdown) |
 
-**O melhor lar do `remotion-templates` Ã© o videoprodutor** (que jÃ¡ o adota como peÃ§a oficial) e o
+**O melhor lar do `remotion-templates` êÂ© o videoprodutor** (que jêÂ¡ o adota como peêÂ§a oficial) e o
 [**video-plan-editor**](https://github.com/inematds/skill-video-plan-editor) (render nativo Remotion no
-roadmap); o [**pixflow**](https://github.com/inematds/pixflow) Ã© o par complementar perfeito â€” faz o fundo
+roadmap); o [**pixflow**](https://github.com/inematds/pixflow) êÂ© o par complementar perfeito ê¢â¬â faz o fundo
 cinema, enquanto o remotion-templates faz o texto/dados por cima (mesmo motor Remotion no pipeline). As
-skills `remotion`/`remotion-best-practices` o aproveitam como referÃªncia.
+skills `remotion`/`remotion-best-practices` o aproveitam como referêÂªncia.
 
-## ConteÃºdo
+## ConteêÂºdo
 
-- `skill/videoprodutor/SKILL.md` â€” gatilho + fluxo + regras de ouro.
-- `skill/videoprodutor/references/` â€” pipeline, mapa-libs-motion (qual lib por tarefa), safe-zones (9:16), fallback-svg.
-- `skill/videoprodutor/scripts/` â€” molde testado: `composition-template.mjs` (3 camadas, auto imagemâ†’SVG, safe zones), `gen-imgs.mjs` (flux2-klein), `svg-icons.mjs` (Ã­cones SVG animados), `fetch-fonts.mjs`.
+- `skill/videoprodutor/SKILL.md` ê¢â¬â gatilho + fluxo + regras de ouro.
+- `skill/videoprodutor/references/` ê¢â¬â pipeline, mapa-libs-motion (qual lib por tarefa), safe-zones (9:16), fallback-svg.
+- `skill/videoprodutor/scripts/` ê¢â¬â molde testado: `composition-template.mjs` (3 camadas, auto imagemê¢â âSVG, safe zones), `gen-imgs.mjs` (flux2-klein), `svg-icons.mjs` (êÂ­cones SVG animados), `fetch-fonts.mjs`.
 
-## DependÃªncias (resumo)
+## DependêÂªncias (resumo)
 
 Node 22+, FFmpeg, HyperFrames (`npx hyperframes`), internet no render (GSAP via CDN), Kokoro TTS + GPU (voz).
 Opcional (com fallback SVG): servidor de imagem inemaimg/flux2-klein em `:8000`.
 
-PeÃ§as reusÃ¡veis vivem em projetos prÃ³prios: `~/projetos/pixflow` (render cinema), `~/projetos/skill-video-plan-editor`,
+PeêÂ§as reusêÂ¡veis vivem em projetos prêÂ³prios: `~/projetos/pixflow` (render cinema), `~/projetos/skill-video-plan-editor`,
 `~/projetos/mdd`, `~/projetos/promptprof`, `~/projetos/fontefilm`, `~/projetos/remotion-templates`,
 `~/projetos/inemaimg` (flux2-klein), `~/projetos/inemavox` (voz).
 
 ## Origem
 
-ExtraÃ­da e consolidada do projeto de arquitetura `videoprodutor` (docs `00..08` + caso de referÃªncia funcional
-`videos/hormozi-12-dicas`, 3 camadas validadas). Esta skill Ã© a destilaÃ§Ã£o executÃ¡vel daquela anÃ¡lise.
+ExtraêÂ­da e consolidada do projeto de arquitetura `videoprodutor` (docs `00..08` + caso de referêÂªncia funcional
+`videos/hormozi-12-dicas`, 3 camadas validadas). Esta skill êÂ© a destilaêÂ§êÂ£o executêÂ¡vel daquela anêÂ¡lise.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto  - ARCKHÉe
