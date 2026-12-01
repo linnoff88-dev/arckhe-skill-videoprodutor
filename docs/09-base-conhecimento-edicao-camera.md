@@ -42,7 +42,7 @@ A base mais completa. É o conhecimento que a skill `video-plan-editor` consome.
 - `~/projetos/promptprof/kairoboost/presets.md` — presets de estilo.
 - `~/projetos/promptprof/kairoboost/SYSTEM-PROMPT.md` — system prompt do refinador.
 
-## 5. Neste repo — `skill-videoprodutor/docs/`
+## 5. Neste repo — `arckhe-skill-videoprodutor/docs/`
 
 Mais arquitetura da fábrica do que técnica de ediçêo, mas complementa:
 
