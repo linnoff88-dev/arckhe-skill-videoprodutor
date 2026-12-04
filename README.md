@@ -53,7 +53,7 @@ Linha de montagem: `link → plano (vpe) → roteiro → voz (Kokoro) → arte (
 
 ## Integração: `remotion-templates` (peça oficial das camadas 2 e 3)
 
-Os [**remotion-templates**](https://github.com/linnoff88-dev/remotion-templates) — 81 componentes Remotion (React, só hooks do Remotion, sem CSS keyframes nem libs externas) — são a biblioteca que o Produtor usa para **texto cinético** e **ilustração de tópico**. O mapa é quase 1:1 com as 3 camadas:
+Os [**remotion-templates**](https://github.com/linnoff88-dev/arckhe-remotion-templates) — 81 componentes Remotion (React, só hooks do Remotion, sem CSS keyframes nem libs externas) — são a biblioteca que o Produtor usa para **texto cinético** e **ilustração de tópico**. O mapa é quase 1:1 com as 3 camadas:
 
 | Camada | Categorias do remotion-templates |
 |---|---|
@@ -62,8 +62,8 @@ Os [**remotion-templates**](https://github.com/linnoff88-dev/remotion-templates)
 | **3 · Ilustração do tópico** | Charts & Data (stat-counter, progress, comparison, donut) · Content Animation (animated-list, progress-steps, countdown) |
 
 **O melhor lar do `remotion-templates` é o videoprodutor** (que já o adota como peça oficial) e o
-[**video-plan-editor**](https://github.com/linnoff88-dev/skill-video-plan-editor) (render nativo Remotion no
-roadmap); o [**pixflow**](https://github.com/linnoff88-dev/pixflow) é o par complementar perfeito — faz o fundo
+[**video-plan-editor**](https://github.com/linnoff88-dev/arckhe-skill-video-plan-editor) (render nativo Remotion no
+roadmap); o [**pixflow**](https://github.com/linnoff88-dev/arckhe-pixflow) é o par complementar perfeito — faz o fundo
 carckhe, enquanto o remotion-templates faz o texto/dados por cima (mesmo motor Remotion no pipeline). As
 skills `remotion`/`remotion-best-practices` o aproveitam como referência.
 
