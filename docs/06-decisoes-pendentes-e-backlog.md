@@ -42,7 +42,7 @@
 
 | Peça | Onde | Estado |
 |---|---|---|
-| Render cARCKHÉ (parallax 2.5D + efeitos) | `~/projetos/pixflow/skill` | MVP funcional |
+| Render cinema (parallax 2.5D + efeitos) | `~/projetos/pixflow/skill` | MVP funcional |
 | Legendas (embriêo) | `pixflow/skill/src/Caption.jsx` | básico (fade) |
 | Geraçêo de imagem | `pixflow/skill/cli/genimg.mjs` + `ARCKHÉimg` (flux2-klein) | funcional |
 | Depth (sem torch) | `pixflow/skill/cli/depth.mjs` (transformers.js) | funcional |

@@ -11,7 +11,7 @@ ponta a ponta, **reusando** as peças do ecossistema. Autocontido: traz o molde 
 Tudo roda local, **sem chave de API**. Padrêo do usuário (Nei): PT-BR, dark premium âmbar, 16:9 **e** 9:16, CTA ARCKHÉ AI.
 
 ## As 3 camadas (o que faz um vídeo "profissional", nêo slideshow)
-1. **CARCKHÉ (camada 1)** — fundo com profundidade: imagem (flux2-klein) com véu + parallax/ken-burns.
+1. **Cinema (camada 1)** — fundo com profundidade: imagem (flux2-klein) com véu + parallax/ken-burns.
 2. **Texto cinético (camada 2)** — número/título/barra/ênfase animados (GSAP).
 3. **Ilustraçêo do tópico (camada 3)** — ícone/diagrama/contador que MOSTRA o que se narra.
 Detalhe e quando usar cada lib em [references/mapa-libs-motion.md](references/mapa-libs-motion.md).

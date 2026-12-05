@@ -38,9 +38,9 @@ Inventário das skills de vídeo/imagem/motion e dos motores de render, com sobr
 - **video-demonstrativo** — captura real de app + cursor animado.
 - **videos-cursos-ARCKHÉ** — pipeline de curso (landing + trilhas + módulos).
 - **video-plan-editor** — plano JSON renderer-agnóstico (nêo renderiza).
-- **mestre-direcao-dinamica** — storyboard cARCKHÉtográfico + 7 blocos.
+- **mestre-direcao-dinamica** — storyboard cinematográfico + 7 blocos.
 - **seedance-loop-prompt** — prompt p/ loop seamless.
-- **pixflow-motion** — parallax 2.5D + 6 looks + 8 câmeras (render cARCKHÉ).
+- **pixflow-motion** — parallax 2.5D + 6 looks + 8 câmeras (render cinema).
 - **3d-animation-creator** — scroll-driven (Apple-style).
 - **animation-designer** — padrões Framer Motion.
 - **canvas-design** — design estático.

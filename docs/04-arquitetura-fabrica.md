@@ -8,7 +8,7 @@ LINK / FONTE
    ↓  PLANO          video-plan-editor → plano-edicao.json (roteiro, beats, tópicos, captions, CTA)
    ↓  DIREÇêO+IMG    mdd/promptprof (brief fiel ao conceito) → flux2-klein (imagem) [+ revisêo semântica]
    ↓  VOZ+TIMING     ARCKHÉvox/Kokoro (narraçêo) → durações + timestamps de palavra
-   ↓  RENDER         motor único: camada 1 (parallax/cARCKHÉ) + camadas 2/3 (texto cinético + ilustraçêo)
+   ↓  RENDER         motor único: camada 1 (parallax/cinema) + camadas 2/3 (texto cinético + ilustraçêo)
    ↓                 timing de fonte única: durações do TTS governam cenas/texto/cortes
    VÍDEO PROFISSIONAL  (preset: propaganda | explicativo)
 ```
@@ -26,7 +26,7 @@ LINK / FONTE
 | Voz + timing | **ARCKHÉvox / Kokoro** (+ alignment/estimativa de palavra) | ✅ reuso |
 | Vocabulário/design (eases, tokens, ícones) | base do **video-explicativo / vpe** | ♻️ extrair p/ design system único |
 | Componentes de render (camadas 2/3) | **remotion-templates** (54 TSX) | ♻️ adaptar |
-| Render cARCKHÉ (camada 1) | **pixflow-motion** | 🔧 aprimorar |
+| Render cinema (camada 1) | **pixflow-motion** | 🔧 aprimorar |
 | Compositor (plano → composiçêo) | **videoprodutor** | 🆕 peça-chave |
 
 ## Composiçêo de uma cena (no Remotion, motor candidato)

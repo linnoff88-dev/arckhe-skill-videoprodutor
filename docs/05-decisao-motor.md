@@ -32,7 +32,7 @@ texto cinético; o shader de parallax do pixflow é portável para qualquer um d
 | Maturidade no setup do usuário | ✅ comprovado (3 skills, cursos, 12 projetos prontos, house style) | ⚠️ pixflow ainda alpha |
 | TTS Kokoro integrado | ✅ já plugado | ⚠️ plugar (fácil: gera WAV → `<Audio>`) |
 | Camadas 2/3 prontas | receitas GSAP (em HTML) | 54 componentes TSX (remotion-templates) |
-| Camada 1 (parallax cARCKHÉ) | dá pra portar (canvas+GSAP) | já existe (pixflow) |
+| Camada 1 (parallax cinema) | dá pra portar (canvas+GSAP) | já existe (pixflow) |
 | Estágio | produçêo | alpha (pixflow) + templates prontos |
 
 ## Argumentos honestos

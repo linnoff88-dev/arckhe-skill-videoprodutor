@@ -18,7 +18,7 @@ O usuário já tem ~11 skills e 6 motores de vídeo espalhados. **~70% da fábri
 **conecta o link à execução automática**. Esta skill é essa peça.
 
 Decisão estratégica: **não refazer do zero, não manter silos** — montar a fábrica reusando o que já funciona,
-com Remotion como motor de render unificado (camada carckhe do pixflow + componentes do remotion-templates para
+com Remotion como motor de render unificado (camada cinema do pixflow + componentes do remotion-templates para
 texto cinético e ilustração de tópico).
 
 ## A linha de montagem
@@ -29,7 +29,7 @@ LINK / FONTE
   → PLANO        (video-plan-editor → plano-edicao.json: roteiro, beats, tópicos, CTA)
   → DIREÇÃO+IMG  (mdd/promptprof brief fiel → flux2-klein imagem  OU  SVG auto)
   → VOZ+TIMING   (arckhevox/Kokoro narração + durações + timestamps)
-  → RENDER       (3 camadas: parallax/carckhe + texto cinético + ilustração de tópico)
+  → RENDER       (3 camadas: parallax/cinema + texto cinético + ilustração de tópico)
   → VÍDEO PROFISSIONAL  (preset: propaganda | explicativo · 16:9 + 9:16)
 ```
 
@@ -45,7 +45,7 @@ Ou manualmente: copie/symlink `skill/videoprodutor` para `~/.claude/skills/video
 
 As **3 camadas** que tornam um vídeo "profissional" (não slideshow):
 
-1. **Carckhe** — fundo com profundidade (imagem + véu + parallax/ken-burns).
+1. **Cinema** — fundo com profundidade (imagem + véu + parallax/ken-burns).
 2. **Texto cinético** — número/título/ênfase animados (GSAP).
 3. **Ilustração do tópico** — ícone/diagrama/contador que mostra o que se narra (SVG animado no fallback).
 
@@ -57,14 +57,14 @@ Os [**remotion-templates**](https://github.com/linnoff88-dev/arckhe-remotion-tem
 
 | Camada | Categorias do remotion-templates |
 |---|---|
-| **1 · Carckhe** | Carckhetic (ken-burns, parallax-pan, vignette, film-burn) · Background · Transition |
+| **1 · Cinema** | Cinematic (ken-burns, parallax-pan, vignette, film-burn) · Background · Transition |
 | **2 · Texto cinético** | Text (animated-text, typewriter, glitch, slide, pulsing) · Intro/Outro (chapter-title, lower-third, end-card) |
 | **3 · Ilustração do tópico** | Charts & Data (stat-counter, progress, comparison, donut) · Content Animation (animated-list, progress-steps, countdown) |
 
 **O melhor lar do `remotion-templates` é o videoprodutor** (que já o adota como peça oficial) e o
 [**video-plan-editor**](https://github.com/linnoff88-dev/arckhe-skill-video-plan-editor) (render nativo Remotion no
 roadmap); o [**pixflow**](https://github.com/linnoff88-dev/arckhe-pixflow) é o par complementar perfeito — faz o fundo
-carckhe, enquanto o remotion-templates faz o texto/dados por cima (mesmo motor Remotion no pipeline). As
+cinema, enquanto o remotion-templates faz o texto/dados por cima (mesmo motor Remotion no pipeline). As
 skills `remotion`/`remotion-best-practices` o aproveitam como referência.
 
 ## Conteúdo
@@ -78,7 +78,7 @@ skills `remotion`/`remotion-best-practices` o aproveitam como referência.
 Node 22+, FFmpeg, HyperFrames (`npx hyperframes`), internet no render (GSAP via CDN), Kokoro TTS + GPU (voz).
 Opcional (com fallback SVG): servidor de imagem arckheimg/flux2-klein em `:8000`.
 
-Peças reusáveis vivem em projetos próprios: `~/projetos/pixflow` (render carckhe), `~/projetos/skill-video-plan-editor`,
+Peças reusáveis vivem em projetos próprios: `~/projetos/pixflow` (render cinema), `~/projetos/skill-video-plan-editor`,
 `~/projetos/mdd`, `~/projetos/promptprof`, `~/projetos/fontefilm`, `~/projetos/remotion-templates`,
 `~/projetos/arckheimg` (flux2-klein), `~/projetos/arckhevox` (voz).
 
