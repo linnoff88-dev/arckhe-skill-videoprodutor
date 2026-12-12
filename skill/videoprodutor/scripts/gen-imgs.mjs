@@ -5,7 +5,7 @@ import { generateImage } from "/home/nmaldaner/projetos/pixflow/skill/cli/genimg
 const STYLE =
   "Flat editorial vector illustration, minimalist geometric shapes, dark navy background color 0D1321, " +
   "warm amber accent color FFC300 with subtle teal accents, premium fintech poster aesthetic, soft glow, " +
-  "cARCKHÉtic depth, lots of empty negative space on the LEFT, subject placed on the RIGHT side, " +
+  "cinematic depth, lots of empty negative space on the LEFT, subject placed on the RIGHT side, " +
   "NO text, no words, no letters, no typography, no numbers";
 
 const JOBS = [
